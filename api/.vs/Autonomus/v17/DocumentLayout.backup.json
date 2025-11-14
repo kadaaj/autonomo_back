@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\emyna\\OneDrive\\Documentos\\API AUTONOMUS\\api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1318BB6C-6AB7-405E-9F97-1DE9FD7DAF91}|Autonomus\\Autonomus.csproj|c:\\users\\emyna\\onedrive\\documentos\\api autonomus\\api\\autonomus\\business\\publicacaoclientebo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1318BB6C-6AB7-405E-9F97-1DE9FD7DAF91}|Autonomus\\Autonomus.csproj|solutionrelative:autonomus\\business\\publicacaoclientebo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1318BB6C-6AB7-405E-9F97-1DE9FD7DAF91}|Autonomus\\Autonomus.csproj|c:\\users\\emyna\\onedrive\\documentos\\api autonomus\\api\\autonomus\\entities\\publicacaocliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1318BB6C-6AB7-405E-9F97-1DE9FD7DAF91}|Autonomus\\Autonomus.csproj|solutionrelative:autonomus\\entities\\publicacaocliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1318BB6C-6AB7-405E-9F97-1DE9FD7DAF91}|Autonomus\\Autonomus.csproj|c:\\users\\emyna\\onedrive\\documentos\\api autonomus\\api\\autonomus\\entities\\publicacaoprestador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1318BB6C-6AB7-405E-9F97-1DE9FD7DAF91}|Autonomus\\Autonomus.csproj|solutionrelative:autonomus\\entities\\publicacaoprestador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1318BB6C-6AB7-405E-9F97-1DE9FD7DAF91}|Autonomus\\Autonomus.csproj|c:\\users\\emyna\\onedrive\\documentos\\api autonomus\\api\\autonomus\\business\\publicacaoprestadorbo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1318BB6C-6AB7-405E-9F97-1DE9FD7DAF91}|Autonomus\\Autonomus.csproj|solutionrelative:autonomus\\business\\publicacaoprestadorbo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1318BB6C-6AB7-405E-9F97-1DE9FD7DAF91}|Autonomus\\Autonomus.csproj|c:\\users\\emyna\\onedrive\\documentos\\api autonomus\\api\\autonomus\\controllers\\publicacaoclientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1318BB6C-6AB7-405E-9F97-1DE9FD7DAF91}|Autonomus\\Autonomus.csproj|solutionrelative:autonomus\\controllers\\publicacaoclientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1318BB6C-6AB7-405E-9F97-1DE9FD7DAF91}|Autonomus\\Autonomus.csproj|c:\\users\\emyna\\onedrive\\documentos\\api autonomus\\api\\autonomus\\controllers\\publicacaoprestadorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1318BB6C-6AB7-405E-9F97-1DE9FD7DAF91}|Autonomus\\Autonomus.csproj|solutionrelative:autonomus\\controllers\\publicacaoprestadorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PublicacaoPrestadorBO.cs",
+              "DocumentMoniker": "C:\\Users\\emyna\\OneDrive\\Documentos\\API AUTONOMUS\\api\\Autonomus\\Business\\PublicacaoPrestadorBO.cs",
+              "RelativeDocumentMoniker": "Autonomus\\Business\\PublicacaoPrestadorBO.cs",
+              "ToolTip": "C:\\Users\\emyna\\OneDrive\\Documentos\\API AUTONOMUS\\api\\Autonomus\\Business\\PublicacaoPrestadorBO.cs",
+              "RelativeToolTip": "Autonomus\\Business\\PublicacaoPrestadorBO.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwE0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T13:44:58.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PublicacaoPrestador.cs",
+              "DocumentMoniker": "C:\\Users\\emyna\\OneDrive\\Documentos\\API AUTONOMUS\\api\\Autonomus\\Entities\\PublicacaoPrestador.cs",
+              "RelativeDocumentMoniker": "Autonomus\\Entities\\PublicacaoPrestador.cs",
+              "ToolTip": "C:\\Users\\emyna\\OneDrive\\Documentos\\API AUTONOMUS\\api\\Autonomus\\Entities\\PublicacaoPrestador.cs",
+              "RelativeToolTip": "Autonomus\\Entities\\PublicacaoPrestador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T14:04:46.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PublicacaoCliente.cs",
+              "DocumentMoniker": "C:\\Users\\emyna\\OneDrive\\Documentos\\API AUTONOMUS\\api\\Autonomus\\Entities\\PublicacaoCliente.cs",
+              "RelativeDocumentMoniker": "Autonomus\\Entities\\PublicacaoCliente.cs",
+              "ToolTip": "C:\\Users\\emyna\\OneDrive\\Documentos\\API AUTONOMUS\\api\\Autonomus\\Entities\\PublicacaoCliente.cs",
+              "RelativeToolTip": "Autonomus\\Entities\\PublicacaoCliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T14:04:44.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PublicacaoClienteBO.cs",
+              "DocumentMoniker": "C:\\Users\\emyna\\OneDrive\\Documentos\\API AUTONOMUS\\api\\Autonomus\\Business\\PublicacaoClienteBO.cs",
+              "RelativeDocumentMoniker": "Autonomus\\Business\\PublicacaoClienteBO.cs",
+              "ToolTip": "C:\\Users\\emyna\\OneDrive\\Documentos\\API AUTONOMUS\\api\\Autonomus\\Business\\PublicacaoClienteBO.cs",
+              "RelativeToolTip": "Autonomus\\Business\\PublicacaoClienteBO.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwEsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T13:45:15.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PublicacaoClienteController.cs",
+              "DocumentMoniker": "C:\\Users\\emyna\\OneDrive\\Documentos\\API AUTONOMUS\\api\\Autonomus\\Controllers\\PublicacaoClienteController.cs",
+              "RelativeDocumentMoniker": "Autonomus\\Controllers\\PublicacaoClienteController.cs",
+              "ToolTip": "C:\\Users\\emyna\\OneDrive\\Documentos\\API AUTONOMUS\\api\\Autonomus\\Controllers\\PublicacaoClienteController.cs",
+              "RelativeToolTip": "Autonomus\\Controllers\\PublicacaoClienteController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T13:26:10.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PublicacaoPrestadorController.cs",
+              "DocumentMoniker": "C:\\Users\\emyna\\OneDrive\\Documentos\\API AUTONOMUS\\api\\Autonomus\\Controllers\\PublicacaoPrestadorController.cs",
+              "RelativeDocumentMoniker": "Autonomus\\Controllers\\PublicacaoPrestadorController.cs",
+              "ToolTip": "C:\\Users\\emyna\\OneDrive\\Documentos\\API AUTONOMUS\\api\\Autonomus\\Controllers\\PublicacaoPrestadorController.cs",
+              "RelativeToolTip": "Autonomus\\Controllers\\PublicacaoPrestadorController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAnwJYAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T13:27:57.357Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

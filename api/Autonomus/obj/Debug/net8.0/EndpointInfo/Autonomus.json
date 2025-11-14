@@ -1,0 +1,1953 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Autonomus",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/AgendaCliente": {
+      "post": {
+        "tags": [
+          "AgendaCliente"
+        ],
+        "operationId": "InserirAgendaCliente",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AgendaCliente"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AgendaCliente"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AgendaCliente"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "number",
+                  "format": "double"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "number",
+                  "format": "double"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "number",
+                  "format": "double"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "AgendaCliente"
+        ],
+        "operationId": "DeletarTudoAgendaCliente",
+        "parameters": [
+          {
+            "name": "idCliente",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/AgendaCliente/{id}": {
+      "get": {
+        "tags": [
+          "AgendaCliente"
+        ],
+        "operationId": "ObterAgendaClientePorId",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/AgendaCliente"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AgendaCliente"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AgendaCliente"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/AgendaPrestador": {
+      "post": {
+        "tags": [
+          "AgendaPrestador"
+        ],
+        "operationId": "InserirAgendaPrestador",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AgendaPrestador"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AgendaPrestador"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AgendaPrestador"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "number",
+                  "format": "double"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "number",
+                  "format": "double"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "number",
+                  "format": "double"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "AgendaPrestador"
+        ],
+        "operationId": "DeletarTudoAgendaPrestador",
+        "parameters": [
+          {
+            "name": "idPrestador",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/AgendaPrestador/{id}": {
+      "get": {
+        "tags": [
+          "AgendaPrestador"
+        ],
+        "operationId": "ObterAgendaPrestadorPorId",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/AgendaPrestador"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AgendaPrestador"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AgendaPrestador"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Chat": {
+      "post": {
+        "tags": [
+          "Chat"
+        ],
+        "operationId": "InserirChat",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "number",
+                  "format": "double"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "number",
+                  "format": "double"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "number",
+                  "format": "double"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Chat"
+        ],
+        "operationId": "DeletarChat",
+        "parameters": [
+          {
+            "name": "idChat",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Chat/{id}": {
+      "get": {
+        "tags": [
+          "Chat"
+        ],
+        "operationId": "ObterChatPorId",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Chat"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Chat"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Chat"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Chat/cliente/{idCliente}": {
+      "get": {
+        "tags": [
+          "Chat"
+        ],
+        "operationId": "ObterChatsPorCliente",
+        "parameters": [
+          {
+            "name": "idCliente",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Chat"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Chat"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Chat"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Chat/prestador/{idPrestador}": {
+      "get": {
+        "tags": [
+          "Chat"
+        ],
+        "operationId": "ObterChatsPorPrestador",
+        "parameters": [
+          {
+            "name": "idPrestador",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Chat"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Chat"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Chat"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Chat/cliente/{idCliente}/prestador/{idPrestador}": {
+      "get": {
+        "tags": [
+          "Chat"
+        ],
+        "operationId": "ObterChatsPorClienteEPrestador",
+        "parameters": [
+          {
+            "name": "idCliente",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "idPrestador",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Chat"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Chat"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Chat"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Cliente": {
+      "get": {
+        "tags": [
+          "Cliente"
+        ],
+        "operationId": "ObterClientes",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Cliente"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Cliente"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Cliente"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Cliente"
+        ],
+        "operationId": "InserirClientes",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Cliente"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Cliente"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Cliente"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "number",
+                  "format": "double"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "number",
+                  "format": "double"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "number",
+                  "format": "double"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Cliente"
+        ],
+        "operationId": "DeletarClientes",
+        "parameters": [
+          {
+            "name": "idCliente",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Cliente"
+        ],
+        "operationId": "AtualizarClientes",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Cliente"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Cliente"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Cliente"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/ClienteFiltro/ObterClientesPorRating": {
+      "get": {
+        "tags": [
+          "ClienteFiltro"
+        ],
+        "parameters": [
+          {
+            "name": "avaliacaominima",
+            "in": "query",
+            "schema": {
+              "type": "number",
+              "format": "double"
+            }
+          },
+          {
+            "name": "avaliacaomaxima",
+            "in": "query",
+            "schema": {
+              "type": "number",
+              "format": "double"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Cliente"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Cliente"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Cliente"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/ClienteFiltro/ObterClientesPorNome": {
+      "get": {
+        "tags": [
+          "ClienteFiltro"
+        ],
+        "parameters": [
+          {
+            "name": "nome",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Cliente"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Cliente"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Cliente"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/ClienteFiltro/ObterClientesPorEstado": {
+      "get": {
+        "tags": [
+          "ClienteFiltro"
+        ],
+        "parameters": [
+          {
+            "name": "estado",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Cliente"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Cliente"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Cliente"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/ClienteFiltro/{id}": {
+      "get": {
+        "tags": [
+          "ClienteFiltro"
+        ],
+        "operationId": "ObterClientePorId",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Cliente"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Cliente"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Cliente"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/HorariosCompativeis": {
+      "get": {
+        "tags": [
+          "HorariosCompativeis"
+        ],
+        "operationId": "ObterHorariosCompativeis",
+        "parameters": [
+          {
+            "name": "idPrestador",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "idCliente",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/AgendaPrestador"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/AgendaPrestador"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/AgendaPrestador"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Login": {
+      "post": {
+        "tags": [
+          "Login"
+        ],
+        "operationId": "Login",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Login"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Login"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Login"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Prestador": {
+      "get": {
+        "tags": [
+          "Prestador"
+        ],
+        "operationId": "ObterPrestador",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Prestador"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Prestador"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Prestador"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Prestador"
+        ],
+        "operationId": "InserirPrestador",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Prestador"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Prestador"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Prestador"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "number",
+                  "format": "double"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "number",
+                  "format": "double"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "number",
+                  "format": "double"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Prestador"
+        ],
+        "operationId": "DeletarPrestador",
+        "parameters": [
+          {
+            "name": "idPrestador",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Prestador"
+        ],
+        "operationId": "AtualizarPrestador",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Prestador"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Prestador"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Prestador"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/PrestadorFiltro/ObterPrestadorPorEstado": {
+      "get": {
+        "tags": [
+          "PrestadorFiltro"
+        ],
+        "parameters": [
+          {
+            "name": "estado",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Prestador"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Prestador"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Prestador"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/PrestadorFiltro/ObterPrestadorPorNome": {
+      "get": {
+        "tags": [
+          "PrestadorFiltro"
+        ],
+        "parameters": [
+          {
+            "name": "nome",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Prestador"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Prestador"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Prestador"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/PrestadorFiltro/{id}": {
+      "get": {
+        "tags": [
+          "PrestadorFiltro"
+        ],
+        "operationId": "ObterPrestadorPorId",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Prestador"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Prestador"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Prestador"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/PublicacaoCliente": {
+      "post": {
+        "tags": [
+          "PublicacaoCliente"
+        ],
+        "operationId": "InserirPublicacaoCliente",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublicacaoClienteCompleta"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublicacaoClienteCompleta"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublicacaoClienteCompleta"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "PublicacaoCliente"
+        ],
+        "operationId": "AtualizarPublicacaoCliente",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublicacaoClienteCompleta"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublicacaoClienteCompleta"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublicacaoClienteCompleta"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "PublicacaoCliente"
+        ],
+        "operationId": "DeletarPublicacaoCliente",
+        "parameters": [
+          {
+            "name": "idCliente",
+            "in": "query",
+            "schema": {
+              "type": "number",
+              "format": "double"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "PublicacaoCliente"
+        ],
+        "operationId": "ObterTodasPublicacoesCliente",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/PublicacaoClienteCompleta"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/PublicacaoClienteCompleta"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/PublicacaoClienteCompleta"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/PublicacaoPrestador": {
+      "post": {
+        "tags": [
+          "PublicacaoPrestador"
+        ],
+        "operationId": "InserirPublicacaoPrestador",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublicacaoPrestadorCompleta"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublicacaoPrestadorCompleta"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublicacaoPrestadorCompleta"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "PublicacaoPrestador"
+        ],
+        "operationId": "AtualizarPublicacaoPrestador",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublicacaoPrestadorCompleta"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublicacaoPrestadorCompleta"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PublicacaoPrestadorCompleta"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "PublicacaoPrestador"
+        ],
+        "operationId": "DeletarPublicacaoPrestador",
+        "parameters": [
+          {
+            "name": "idPrestador",
+            "in": "query",
+            "schema": {
+              "type": "number",
+              "format": "double"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "PublicacaoPrestador"
+        ],
+        "operationId": "ObterTodasPublicacoesPrestador",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/PublicacaoPrestadorCompleta"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/PublicacaoPrestadorCompleta"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/PublicacaoPrestadorCompleta"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AgendaCliente": {
+        "type": "object",
+        "properties": {
+          "idAgendaCliente": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idCliente": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diaSemana": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "horario": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AgendaPrestador": {
+        "type": "object",
+        "properties": {
+          "idAgendaPrestador": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idPrestador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diaSemana": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "horario": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Chat": {
+        "required": [
+          "dataEnvio"
+        ],
+        "type": "object",
+        "properties": {
+          "idChat": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "textoChat": {
+            "type": "string",
+            "nullable": true
+          },
+          "dataEnvio": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "idCliente": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "idPrestador": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Cliente": {
+        "required": [
+          "emailCliente",
+          "estadoCliente",
+          "generoCliente",
+          "nomeCliente",
+          "sobrenomeCliente",
+          "telefoneCliente"
+        ],
+        "type": "object",
+        "properties": {
+          "idCliente": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nomeCliente": {
+            "type": "string",
+            "nullable": true
+          },
+          "sobrenomeCliente": {
+            "type": "string",
+            "nullable": true
+          },
+          "emailCliente": {
+            "type": "string",
+            "nullable": true
+          },
+          "generoCliente": {
+            "type": "string",
+            "nullable": true
+          },
+          "estadoCliente": {
+            "type": "string",
+            "nullable": true
+          },
+          "telefoneCliente": {
+            "type": "string",
+            "nullable": true
+          },
+          "senhaCliente": {
+            "type": "string",
+            "nullable": true
+          },
+          "avaliacaoCliente": {
+            "type": "number",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false
+      },
+      "Login": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "senha": {
+            "type": "string",
+            "nullable": true
+          },
+          "tipo": {
+            "type": "string",
+            "nullable": true
+          },
+          "idUsuario": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "LoginRequest": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "senha": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Prestador": {
+        "required": [
+          "emailPrestador",
+          "estadoPrestador",
+          "generoPrestador",
+          "nomePrestador",
+          "senhaPrestador",
+          "sobrenomePrestador",
+          "telefonePrestador"
+        ],
+        "type": "object",
+        "properties": {
+          "idPrestador": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nomePrestador": {
+            "type": "string",
+            "nullable": true
+          },
+          "sobrenomePrestador": {
+            "type": "string",
+            "nullable": true
+          },
+          "emailPrestador": {
+            "type": "string",
+            "nullable": true
+          },
+          "generoPrestador": {
+            "type": "string",
+            "nullable": true
+          },
+          "estadoPrestador": {
+            "type": "string",
+            "nullable": true
+          },
+          "telefonePrestador": {
+            "type": "string",
+            "nullable": true
+          },
+          "senhaPrestador": {
+            "type": "string",
+            "nullable": true
+          },
+          "avaliacaoPrestador": {
+            "type": "number",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false
+      },
+      "PublicacaoCliente": {
+        "required": [
+          "categoriaPublicacaoCliente",
+          "descricaoPublicacaoCliente",
+          "formaDeAtendimentoCliente"
+        ],
+        "type": "object",
+        "properties": {
+          "idPublicacaoCliente": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idCliente": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "categoriaPublicacaoCliente": {
+            "type": "string",
+            "nullable": true
+          },
+          "descricaoPublicacaoCliente": {
+            "type": "string",
+            "nullable": true
+          },
+          "valorPublicacaoCliente": {
+            "type": "number",
+            "format": "double"
+          },
+          "formaDeAtendimentoCliente": {
+            "type": "string",
+            "nullable": true
+          },
+          "dataPublicacaoCliente": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "PublicacaoClienteCompleta": {
+        "type": "object",
+        "properties": {
+          "publicacaoCliente": {
+            "$ref": "#/components/schemas/PublicacaoCliente"
+          },
+          "publicacaoClienteSubcategorias": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PublicacaoClienteSubcategoria"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PublicacaoClienteSubcategoria": {
+        "required": [
+          "subcategoriaCliente"
+        ],
+        "type": "object",
+        "properties": {
+          "idPublicacaoClienteSubcategoria": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idPublicacaoCliente": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "subcategoriaCliente": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PublicacaoPrestador": {
+        "required": [
+          "categoriaPublicacaoPrestador",
+          "descricaoPublicacaoPrestador",
+          "formaDeAtendimentoPrestador"
+        ],
+        "type": "object",
+        "properties": {
+          "idPublicacaoPrestador": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idPrestador": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "categoriaPublicacaoPrestador": {
+            "type": "string",
+            "nullable": true
+          },
+          "descricaoPublicacaoPrestador": {
+            "type": "string",
+            "nullable": true
+          },
+          "valorPublicacaoPrestador": {
+            "type": "number",
+            "format": "double"
+          },
+          "formaDeAtendimentoPrestador": {
+            "type": "string",
+            "nullable": true
+          },
+          "dataPublicacaoPrestador": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "PublicacaoPrestadorAbordagem": {
+        "required": [
+          "descricaoAbordagemPrestador"
+        ],
+        "type": "object",
+        "properties": {
+          "idPrestadorAbordagem": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idPublicacaoPrestador": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "descricaoAbordagemPrestador": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PublicacaoPrestadorCompleta": {
+        "type": "object",
+        "properties": {
+          "publicacaoPrestador": {
+            "$ref": "#/components/schemas/PublicacaoPrestador"
+          },
+          "publicacaoPrestadorAbordagens": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PublicacaoPrestadorAbordagem"
+            },
+            "nullable": true
+          },
+          "publicacaoPrestadorExperiencias": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PublicacaoPrestadorExperiencias"
+            },
+            "nullable": true
+          },
+          "publicacaoPrestadorHabilidades": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PublicacaoPrestadorHabilidades"
+            },
+            "nullable": true
+          },
+          "publicacaoPrestadorQualidades": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PublicacaoPrestadorQualidades"
+            },
+            "nullable": true
+          },
+          "publicacaoPrestadorSubcategorias": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PublicacaoPrestadorSubcategoria"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PublicacaoPrestadorExperiencias": {
+        "required": [
+          "descricaoExperienciaPrestador"
+        ],
+        "type": "object",
+        "properties": {
+          "idPublicacaoPrestadorExperiencia": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idPublicacaoPrestador": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "descricaoExperienciaPrestador": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PublicacaoPrestadorHabilidades": {
+        "required": [
+          "descricaoHabilidadePrestador"
+        ],
+        "type": "object",
+        "properties": {
+          "idPrestadorHabilidades": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idPublicacaoPrestador": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "descricaoHabilidadePrestador": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PublicacaoPrestadorQualidades": {
+        "required": [
+          "descricaoQualidadePrestador"
+        ],
+        "type": "object",
+        "properties": {
+          "idPrestadorQualidades": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idPublicacaoPrestador": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "descricaoQualidadePrestador": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PublicacaoPrestadorSubcategoria": {
+        "required": [
+          "subcategoriaPrestador"
+        ],
+        "type": "object",
+        "properties": {
+          "idPublicacaoPrestadorSubcategoria": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idPublicacaoPrestador": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "subcategoriaPrestador": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}
